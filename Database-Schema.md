@@ -25,7 +25,7 @@
 | created_at         | datetime  | not null                       |
 | updated_at         | datetime  | not null                       |
 
-seller_id references users . 
+seller_id references users  
 
 ## carts
 | column name     | data type | details                        |
@@ -37,8 +37,8 @@ seller_id references users .
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-owner_id references users . 
-seller_id references users (one active cart per seller's store) . 
+owner_id references users  
+seller_id references users (one active cart per seller's store)  
 
 ## cart_items
 | column name     | data type | details                        |
@@ -50,8 +50,8 @@ seller_id references users (one active cart per seller's store) .
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-item_id references items . 
-cart_id references carts . 
+item_id references items   
+cart_id references carts  
 
 ## reviews
 | column name     | data type | details                        |
@@ -65,8 +65,8 @@ cart_id references carts .
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-item_id references items . 
-author_id references users . 
+item_id references items  
+author_id references users  
 
 ## favorites
 | column name     | data type | details                        |
@@ -77,5 +77,5 @@ author_id references users .
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-item_id references items . 
-user_id references users . 
+item_id references items   
+user_id references users  
